@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AmbaTech - Laptop Gaming Profesional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        :root {
+            --primary: #8b5cf6;
+            --secondary: #06b6d4;
+            --accent: #f59e0b;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0a;
+        }
+        
+        .tech-font {
+            font-family: 'Orbitron', monospace;
+        }
+        
+        .gradient-border {
+            background: linear-gradient(45deg, var(--primary), var(--secondary), var(--accent));
+            background-size: 300% 300%;
+            animation: gradient 4s ease infinite;
+            padding: 1px;
+        }
+        
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .glow-effect {
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+        }
+        
+        .hero-bg {
+            background: radial-gradient(circle at 20% 50%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(6, 182, 212, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 40% 20%, rgba(245, 158, 11, 0.1) 0%, transparent 50%);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(139, 92, 246, 0.3);
+        }
+        
+        .product-card {
+            transition: all 0.3s ease;
+        }
+        
+        .scroll-indicator {
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-300 overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black/90 backdrop-blur-md border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-desktop text-3xl text-purple-500 tech-font"></i>
+                    <span class="text-2xl font-bold tech-font bg-gradient-to-r from-purple-500 to-cyan-500 bg-clip-text text-transparent">AmbaTech</span>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="hover:text-purple-400 transition">Home</a>
+                    <a href="#products" class="hover:text-purple-400 transition">Products</a>
+                    <a href="#specs" class="hover:text-purple-400 transition">Specifications</a>
+                    <a href="#contact" class="hover:text-purple-400 transition">Contact</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="#contact">
+                    <button class="bg-purple-600 hover:bg-purple-700 px-6 py-2 rounded-full transition">
+                        <i class="fas fa-shopping-cart mr-2"></i>Order Now
+                    </button>
+                    </a>
+                    <button class="md:hidden">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center hero-bg relative">
+        <div class="text-center z-10">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 tech-font">
+                <span class="bg-gradient-to-r from-purple-500 via-cyan-500 to-orange-500 bg-clip-text text-transparent">
+                    AMBA GAMING
+                </span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 text-gray-400">
+                Experience Ultimate Performance in the Ambatech
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#products">
+                <button class="bg-purple-600 hover:bg-purple-700 px-8 py-4 rounded-full text-lg font-semibold transition transform hover:scale-105">
+                    Explore Collection
+                </button>
+                </a>
+                <a href="#specs">
+                <button class="border border-purple-600 hover:bg-purple-600/20 px-8 py-4 rounded-full text-lg font-semibold transition">
+                    View Specifications
+                </button>
+                 </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 scroll-indicator">
+            <i class="fas fa-chevron-down text-3xl text-purple-500"></i>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-gray-900/50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 tech-font">Why Choose AmbaTech</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-8 rounded-lg bg-gray-800/50 border border-gray-700 hover:border-purple-500 transition">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-purple-500/20 rounded-full flex items-center justify-center">
+                        <i class="fas fa-microchip text-3xl text-purple-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Latest Processors</h3>
+                    <p class="text-gray-400">Intel Core i9 dan AMD Ryzen 9 terbaru untuk performa maksimal</p>
+                </div>
+                
+                <div class="text-center p-8 rounded-lg bg-gray-800/50 border border-gray-700 hover:border-cyan-500 transition">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-cyan-500/20 rounded-full flex items-center justify-center">
+                        <i class="fas fa-memory text-3xl text-cyan-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">DDR5 Memory</h3>
+                    <p class="text-gray-400">RAM DDR5 dengan kecepatan hingga 6400MHz untuk multitasking tanpa batas</p>
+                </div>
+                
+                <div class="text-center p-8 rounded-lg bg-gray-800/50 border border-gray-700 hover:border-orange-500 transition">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-orange-500/20 rounded-full flex items-center justify-center">
+                        <i class="fas fa-tv text-3xl text-orange-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">RTX Graphics</h3>
+                    <p class="text-gray-400">NVIDIA RTX 4070/4080/4090 untuk gaming dalam resolusi 4K</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 tech-font">Our Products</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card bg-gray-900 rounded-lg overflow-hidden border border-gray-800">
+                    <div class="relative">
+                        <img src="axioo.jfif" alt="DarkTech Pro" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 right-4 bg-purple-600 px-3 py-1 rounded-full text-sm font-semibold">NEW</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Hype 5 Amd X6</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="ml-2 text-gray-400">(4.5/5)</span>
+                        </div>
+                        <ul class="space-y-2 mb-4 text-sm">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Amd Ryzen 5-6600H</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>AMD RADEON VEGA 8 ZEN+</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>16GB DDR5 RAM</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>512GB NVMe SSD</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-3xl font-bold text-purple-500">Rp 7.349.000</span>
+                              <a href="#contact">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-6 py-2 rounded-full transition">
+                                Order
+                            </button>
+                              </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card bg-gray-900 rounded-lg overflow-hidden border border-gray-800">
+                    <div class="relative">
+                        <img src="msi.jpg" alt="DarkTech Elite" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 right-4 bg-orange-600 px-3 py-1 rounded-full text-sm font-semibold">HOT</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Titan 18 HX AI A2XW</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="ml-2 text-gray-400">(5/5)</span>
+                        </div>
+                        <ul class="space-y-2 mb-4 text-sm">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Intel® Core™ i9 285HX</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>GeForce RTX™ 5090 24GB</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>64GB DDR5 RAM</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>6TB NVMe SSD</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-3xl font-bold text-purple-500">Rp 113.999.000</span>
+                              <a href="#contact">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-6 py-2 rounded-full transition">
+                                Order
+                            </button>
+                              </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card bg-gray-900 rounded-lg overflow-hidden border border-gray-800">
+                    <div class="relative">
+                        <img src="cyborg.jpg" alt="DarkTech Beast" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 right-4 bg-red-600 px-3 py-1 rounded-full text-sm font-semibold">LIMITED</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Cyborg 15 A13V</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="ml-2 text-gray-400">(5/5)</span>
+                        </div>
+                        <ul class="space-y-2 mb-4 text-sm">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Intel® Core™ i7-13620H</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>GEFORCE RTX 40 SERIES</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>64GB DDR5 RAM</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>4TB NVMe SSD</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-3xl font-bold text-purple-500">Rp 15.399.000</span>
+                              <a href="#contact">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-6 py-2 rounded-full transition">
+                                Order
+                            </button>
+                              </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!--Product 4-->
+                <div class="product-card bg-gray-900 rounded-lg overflow-hidden border border-gray-800">
+                    <div class="relative">
+                        <img src="legion.jpg" alt="DarkTech Elite" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 right-4 bg-orange-600 px-3 py-1 rounded-full text-sm font-semibold">HOT</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Legion Pro 7i</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="ml-2 text-gray-400">(5/5)</span>
+                        </div>
+                        <ul class="space-y-2 mb-4 text-sm">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Intel Core Ultra 9 275HX</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>NVIDIA® GeForce RTX™ 5090</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>32GB DDR5 RAM</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>2TB NVMe SSD</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-3xl font-bold text-purple-500">Rp 59.949.000</span>
+                              <a href="#contact">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-6 py-2 rounded-full transition">
+                                Order
+                            </button>
+                             </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5-->
+                 <div class="product-card bg-gray-900 rounded-lg overflow-hidden border border-gray-800">
+                    <div class="relative">
+                        <img src="asus.jpg" alt="DarkTech Elite" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 right-4 bg-orange-600 px-3 py-1 rounded-full text-sm font-semibold">HOT</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">ASUS TUF Gaming A15</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="ml-2 text-gray-400">(5/5)</span>
+                        </div>
+                        <ul class="space-y-2 mb-4 text-sm">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>AMD Ryzen™ 7 7445HS</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>NVIDIA® GeForce RTX™ 3050</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>16GB DDR5 RAM</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>512GB NVMe SSD</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-3xl font-bold text-purple-500">Rp 13.999.000</span>
+                              <a href="#contact">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-6 py-2 rounded-full transition">
+                                Order
+                            </button>
+                             </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!--Product 6-->
+                <div class="product-card bg-gray-900 rounded-lg overflow-hidden border border-gray-800">
+                    <div class="relative">
+                        <img src="rog.jpg" alt="DarkTech Beast" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 right-4 bg-red-600 px-3 py-1 rounded-full text-sm font-semibold">LIMITED</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">ROG Strix G16</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="ml-2 text-gray-400">(5/5)</span>
+                        </div>
+                        <ul class="space-y-2 mb-4 text-sm">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Intel® Core™ Ultra 9 275HX </li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>GeForce RTX™ 5080</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>32GBGB DDR5 RAM</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>2TB NVMe SSD</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-3xl font-bold text-purple-500">Rp 36.989.000</span>
+                              <a href="#contact">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-6 py-2 rounded-full transition">
+                                Order
+                            </button>
+                             </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!--Product 7-->
+                <div class="product-card bg-gray-900 rounded-lg overflow-hidden border border-gray-800">
+                    <div class="relative">
+                        <img src="advan.jpg" alt="DarkTech Pro" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 right-4 bg-purple-600 px-3 py-1 rounded-full text-sm font-semibold">NEW</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Advan Workplus</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="ml-2 text-gray-400">(4.5/5)</span>
+                        </div>
+                        <ul class="space-y-2 mb-4 text-sm">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>AMD Ryzen 5 6600H</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i> AMD Integrated graphics</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>16GB DDR5 RAM</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>1TB NVMe SSD</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-3xl font-bold text-purple-500">Rp 8.999.000</span>
+                              <a href="#contact">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-6 py-2 rounded-full transition">
+                                Order
+                            </button>
+                             </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!--Product 8-->
+                <div class="product-card bg-gray-900 rounded-lg overflow-hidden border border-gray-800">
+                    <div class="relative">
+                        <img src="pongo.webp" alt="DarkTech Pro" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 right-4 bg-purple-600 px-3 py-1 rounded-full text-sm font-semibold">NEW</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Pongo Studio X</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="ml-2 text-gray-400">(5/5)</span>
+                        </div>
+                        <ul class="space-y-2 mb-4 text-sm">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Intel® Core™ i9-13420HX</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>NVIDIA® GeForce RTX ™ 4070</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>32GB DDR5 RAM</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>1TB NVMe SSD</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-3xl font-bold text-purple-500">Rp 30.749.000</span>
+                              <a href="#contact">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-6 py-2 rounded-full transition">
+                                Order
+                            </button>
+                              </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!--Product 9-->
+                <div class="product-card bg-gray-900 rounded-lg overflow-hidden border border-gray-800">
+                    <div class="relative">
+                        <img src="acer.jfif" alt="DarkTech Pro" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 right-4 bg-purple-600 px-3 py-1 rounded-full text-sm font-semibold">NEW</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Acer Nitro V 15</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="ml-2 text-gray-400">(4.5/5)</span>
+                        </div>
+                        <ul class="space-y-2 mb-4 text-sm">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Intel® Core™ i5-13420H</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>NVIDIA® GeForce RTX™ 4050</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>16GB DDR5 RAM</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>512GB NVMe SSD</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-3xl font-bold text-purple-500">Rp 14.499.000</span>
+                              <a href="#contact">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-6 py-2 rounded-full transition">
+                                Order
+                            </button>
+                              </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specifications Section -->
+    <section id="specs" class="py-20 bg-gray-900/50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 tech-font">Technical Specifications</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 text-purple-400">Processor Options</h3>
+                    <table class="w-full bg-gray-800/50 rounded-lg overflow-hidden">
+                        <thead>
+                            <tr class="bg-gray-700">
+                                <th class="px-4 py-3 text-left">Model</th>
+                                <th class="px-4 py-3 text-left">Cores</th>
+                                <th class="px-4 py-3 text-left">Boost</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-t border-gray-700">
+                                <td class="px-4 py-3">Intel Core i7-13700H</td>
+                                <td class="px-4 py-3">14/20</td>
+                                <td class="px-4 py-3">5.0GHz</td>
+                            </tr>
+                            <tr class="border-t border-gray-700">
+                                <td class="px-4 py-3">Intel Core i9-13900HX</td>
+                                <td class="px-4 py-3">24/32</td>
+                                <td class="px-4 py-3">5.6GHz</td>
+                            </tr>
+                            <tr class="border-t border-gray-700">
+                                <td class="px-4 py-3">AMD Ryzen 7 7840HS</td>
+                                <td class="px-4 py-3">8/16</td>
+                                <td class="px-4 py-3">5.1GHz</td>
+                            </tr>
+                            <tr class="border-t border-gray-700">
+                                <td class="px-4 py-3">AMD Ryzen 9 7945HX</td>
+                                <td class="px-4 py-3">16/32</td>
+                                <td class="px-4 py-3">5.8GHz</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 text-cyan-400">Graphics Cards</h3>
+                    <table class="w-full bg-gray-800/50 rounded-lg overflow-hidden">
+                        <thead>
+                            <tr class="bg-gray-700">
+                                <th class="px-4 py-3 text-left">GPU</th>
+                                <th class="px-4 py-3 text-left">VRAM</th>
+                                <th class="px-4 py-3 text-left">TGP</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-t border-gray-700">
+                                <td class="px-4 py-3">NVIDIA RTX 4060 Laptop</td>
+                                <td class="px-4 py-3">8GB GDDR6</td>
+                                <td class="px-4 py-3">115W</td>
+                            </tr>
+                            <tr class="border-t border-gray-700">
+                                <td class="px-4 py-3">NVIDIA RTX 4070 Laptop</td>
+                                <td class="px-4 py-3">8GB GDDR6</td>
+                                <td class="px-4 py-3">140W</td>
+                            </tr>
+                            <tr class="border-t border-gray-700">
+                                <td class="px-4 py-3">NVIDIA RTX 4080 Laptop</td>
+                                <td class="px-4 py-3">12GB GDDR6</td>
+                                <td class="px-4 py-3">175W</td>
+                            </tr>
+                            <tr class="border-t border-gray-700">
+                                <td class="px-4 py-3">NVIDIA RTX 4090 Laptop</td>
+                                <td class="px-4 py-3">16GB GDDR6</td>
+                                <td class="px-4 py-3">200W</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+         <div class="container mx-auto px-6">
+             <h2 class="text-4xl font-bold text-center mb-16 tech-font">Get Your AmbaTech</h2>
+              <div class="max-w-4xl mx-auto">
+                 <div class="bg-gray-900 rounded-lg p-8 border border-gray-800">
+                    <form class="space-y-6"> <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                     <label class="block mb-2">Nama Lengkap</label>
+                      <input type="text" class="w-full px-4 py-2 bg-gray-800 rounded-lg border border-gray-700 focus:border-purple-500 focus:outline-none" placeholder="John Doe">
+                        </div>
+                              <div> <label class="block mb-2">Email</label>
+                               <input type="email" class="w-full px-4 py-2 bg-gray-800 rounded-lg border border-gray-700 focus:border-purple-500 focus:outline-none" placeholder="john@example.com">
+                             </div>
+                             </div>
+                              <div>
+                                 <label class="block mb-2">Produk yang Dipilih</label>
+                                  <select class="w-full px-4 py-2 bg-gray-800 rounded-lg border border-gray-700 focus:border-purple-500 focus:outline-none">
+                                     <option>Hype 5 Amd X6 - Rp 7.349.000</option>
+                                      <option>Titan 18 HX AI A2XW - Rp 113.999.000</option>
+                                       <option>Cyborg 15 A13V - Rp 15.399.000</option>
+                                       <option>Legion Pro 7i - Rp 54.949.000</option>
+                                       <option>ASUS TUF Gaming A15 - Rp 13.999.000</option>
+                                       <option>ROG Strix G16 - Rp 36.989.000</option>
+                                       <option>Advan Workplus - Rp 8.999.000</option>
+                                       <option>Pongo Studio X - Rp 30.749.000</option>
+                                       <option>Acer Nitro V 15 - Rp 14.499.000</option>
+                                     </select>
+                                     </div>
+                                      <div>
+                                         <label class="block mb-2">Alamat Pelanggan</label>
+                                          <textarea class="w-full px-4 py-2 bg-gray-800 rounded-lg border border-gray-700 focus:border-purple-500 focus:outline-none" rows="4" placeholder="Masukan alamat anda..."></textarea>
+                                         </div>
+                                          <button type="submit" class="w-full bg-gradient-to-r from-purple-600 to-cyan-600 hover:from-purple-700 hover:to-cyan-700 py-3 rounded-lg font-semibold text-lg transition"> Submit Order </button>
+                                         </form>
+                                         </div> 
+                                         <div class="mt-8 text-center"> <p class="mb-4">Atau hubungi kami langsung:</p>
+                                          <div class="flex justify-center space-x-6">
+                                             <a href="https://wa.me/6287876833897?text=Saya+ingin+bertanya+dahalu" class="text-purple-400 hover:text-purple-300 transition">
+                                                 <i class="fab fa-whatsapp text-3xl"></i>
+                                                 </a>
+                                                  <a href="https://www.instagram.com/alpad_aja/" class="text-purple-400 hover:text-purple-300 transition">
+                                                     <i class="fab fa-instagram text-3xl"></i>
+                                                     </a> 
+                                                     <a href="https://www.facebook.com/Fadzz282" class="text-purple-400 hover:text-purple-300 transition">
+                                                         <i class="fab fa-facebook text-3xl"></i> 
+                                                        </a>
+                                                         <a href="https://web.telegram.org/k/#@Scyforst" class="text-purple-400 hover:text-purple-300 transition">
+                                                             <i class="fab fa-telegram text-3xl"></i> 
+                                                            </a>
+                                                         </div> 
+                                                        </div>
+                                                     </div>
+                                                     </div> 
+                                                    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-gray-800 py-8">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-2 mb-4 md:mb-0">
+                    <i class="fas fa-desktop text-2xl text-purple-500 tech-font"></i>
+                    <span class="text-xl font-bold tech-font bg-gradient-to-r from-purple-500 to-cyan-500 bg-clip-text text-transparent">AmbaTech</span>
+                </div>
+                
+                <div class="flex space-x-6 mb-4 md:mb-0">
+                    <a href="#" class="text-gray-400 hover:text-purple-400 transition">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-purple-400 transition">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-purple-400 transition">Warranty</a>
+                </div>
+                
+                <p class="text-gray-500 text-sm">© 2026 AmbaTech. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-black/95');
+            } else {
+                nav.classList.remove('bg-black/95');
+            }
+        });
+
+        // Active navigation
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('nav a[href^="#"]');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-purple-400');
+                if (link.getAttribute('href').slice(1) === current) {
+                    link.classList.add('text-purple-400');
+                }
+            });
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Terima kasih! Pesanan Anda telah diterima. Kami akan segera menghubungi Anda.');
+            e.target.reset();
+        });
+
+        // Product hover effect
+        document.querySelectorAll('.product-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.classList.add('glow-effect');
+            });
+            card.addEventListener('mouseleave', () => {
+                card.classList.remove('glow-effect');
+            });
+        });
+    </script>
+</body>
+</html>
